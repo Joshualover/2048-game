@@ -41,7 +41,7 @@
 ## 🚀 快速开始
 
 ### 方法 1：直接打开
-直接在浏览器中打开 `2048-game.html` 文件即可开始游戏。
+直接在浏览器中打开 `index.html` 文件即可开始游戏。
 
 ### 方法 2：本地服务器
 ```bash
@@ -49,7 +49,7 @@
 python3 -m http.server 8000
 
 # 然后访问
-# http://localhost:8000/2048-game.html
+# http://localhost:8000/
 ```
 
 ### 方法 3：在线体验
